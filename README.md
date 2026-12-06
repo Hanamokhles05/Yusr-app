@@ -18,3 +18,4 @@ To run the application locally:
 ```bash
 pip install streamlit
 streamlit run app.py
+https://yusr-app-ancvhq3zyrqckrfcevrjdp.streamlit.app/
